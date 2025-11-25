@@ -1,0 +1,217 @@
+[00:00:01.247] Server  LOG     
+[00:00:01.248] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:01.248] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:01.248] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:01.249] Server  LOG     
+[00:00:01.249] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+
+[00:00:01.249] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:01.249] Server  LOG     
+[00:00:01.545] Server  LOG      ✓ Ready in 1076ms
+[00:00:09.378] Server  LOG      ○ Compiling / ...
+[00:00:30.107] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:31.868] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:31.868] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:31.868] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764008189294}
+[00:00:35.653] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\.next\dev\server\chunks\[root-of-the-server]__91cc1db4._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:35.675] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:35.696] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\.next\dev\server\chunks\node_modules_next_f0875563._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:35.709] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:35.713] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:35.715] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:35.716] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:35.717] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:35.718] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:35.721] Server  ERROR   Error fetching APOD: Error: NASA API error: 429
+[00:00:37.421] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\.next\dev\server\chunks\[root-of-the-server]__91cc1db4._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:37.422] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:37.424] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\.next\dev\server\chunks\node_modules_next_f0875563._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:37.424] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:37.426] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:37.426] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:37.427] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:37.428] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:37.428] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:37.429] Server  ERROR   Error fetching APOD: Error: NASA API error: 429
+[00:00:39.086] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\.next\dev\server\chunks\[root-of-the-server]__91cc1db4._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:39.087] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:39.088] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\.next\dev\server\chunks\node_modules_next_f0875563._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:39.088] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:39.089] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:39.089] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:39.090] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:39.091] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:39.091] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:39.092] Server  ERROR   Error fetching APOD: Error: NASA API error: 429
+[00:00:47.783] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\.next\dev\server\chunks\[root-of-the-server]__91cc1db4._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:47.785] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:47.785] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\.next\dev\server\chunks\node_modules_next_f0875563._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:47.786] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:47.787] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:47.788] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:47.788] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:47.790] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:47.791] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:47.792] Server  ERROR   Error fetching APOD: Error: NASA API error: 429
+[00:00:49.618] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\.next\dev\server\chunks\[root-of-the-server]__91cc1db4._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:49.620] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:49.620] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\.next\dev\server\chunks\node_modules_next_f0875563._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:49.623] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:49.624] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:49.625] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:49.626] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:49.627] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:49.627] Server  ERROR   C:\Users\vamsi\Downloads\nasa-apod-explorer (1)\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:00:49.628] Server  ERROR   Error fetching APOD: Error: NASA API error: 429
+[00:00:52.732] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:52.887] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <RedirectBoundary>
+      <RedirectErrorBoundary router={{...}}>
+        <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} segmentPath={[...]} ...>
+          <SegmentViewNode type="page" pagePath="page.tsx">
+            <SegmentTrieNode>
+            <ClientPageRoot Component={function Home} serverProvidedParams={{...}}>
+              <Home params={Promise} searchParams={Promise}>
+                <div className="min-h-scre...">
+                  <header>
+                  <main className="max-w-7xl ...">
+                    <div className="space-y-8">
+                      <div className="grid grid-...">
+                        <div>
+                        <div className="space-y-6">
+                          <DatePicker selectedDate="2025-11-24" onDateChange={function bound dispatchSetState} ...>
+                            <div className="bg-card bo...">
+                              <div>
+                              <input
+                                type="date"
+                                value="2025-11-24"
+                                onChange={function handleDateInput}
+                                className="w-full px-3 py-2 bg-background border border-border rounded-lg text-foregro..."
+                                max="2025-11-24"
+                                min="1995-06-16"
+-                               data-np-intersection-state="visible"
+                              >
+                              ...
+                      ...
+          ...
+        ...
+
+[00:00:52.887] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:52.887] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:52.887] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764008210641}
+[00:01:49.906] Server  LOG        Reload env: .env
+[00:02:36.038] Server  LOG        Reload env: .env
+[00:02:40.314] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:40.495] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <RedirectBoundary>
+      <RedirectErrorBoundary router={{...}}>
+        <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} segmentPath={[...]} ...>
+          <SegmentViewNode type="page" pagePath="page.tsx">
+            <SegmentTrieNode>
+            <ClientPageRoot Component={function Home} serverProvidedParams={{...}}>
+              <Home params={Promise} searchParams={Promise}>
+                <div className="min-h-scre...">
+                  <header>
+                  <main className="max-w-7xl ...">
+                    <div className="space-y-8">
+                      <div className="grid grid-...">
+                        <div>
+                        <div className="space-y-6">
+                          <DatePicker selectedDate="2025-11-24" onDateChange={function bound dispatchSetState} ...>
+                            <div className="bg-card bo...">
+                              <div>
+                              <input
+                                type="date"
+                                value="2025-11-24"
+                                onChange={function handleDateInput}
+                                className="w-full px-3 py-2 bg-background border border-border rounded-lg text-foregro..."
+                                max="2025-11-24"
+                                min="1995-06-16"
+-                               data-np-intersection-state="visible"
+                              >
+                              ...
+                      ...
+          ...
+        ...
+
+[00:02:40.495] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:40.495] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:40.496] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764008318231}
+[00:12:14.331] Server  LOG      ✓ Compiled in 85ms
+[00:12:22.835] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:23.028] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:12:23.028] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:12:23.028] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764008900783}
+[00:12:33.589] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:33.765] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <RedirectBoundary>
+      <RedirectErrorBoundary router={{...}}>
+        <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} segmentPath={[...]} ...>
+          <SegmentViewNode type="page" pagePath="page.tsx">
+            <SegmentTrieNode>
+            <ClientPageRoot Component={function Home} serverProvidedParams={{...}}>
+              <Home params={Promise} searchParams={Promise}>
+                <div className="min-h-scre...">
+                  <header>
+                  <main className="max-w-7xl ...">
+                    <div className="space-y-8">
+                      <div className="grid grid-...">
+                        <div>
+                        <div className="space-y-6">
+                          <DatePicker selectedDate="2025-11-24" onDateChange={function bound dispatchSetState} ...>
+                            <div className="bg-card bo...">
+                              <div>
+                              <input
+                                type="date"
+                                value="2025-11-24"
+                                onChange={function handleDateInput}
+                                className="w-full px-3 py-2 bg-background border border-border rounded-lg text-foregro..."
+                                max="2025-11-24"
+                                min="1995-06-16"
+-                               data-np-intersection-state="visible"
+                              >
+                              ...
+                      ...
+          ...
+        ...
+
+[00:12:33.765] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:12:33.765] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:12:33.766] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764008911519}

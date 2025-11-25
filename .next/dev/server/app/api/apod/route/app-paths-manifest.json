@@ -1,0 +1,3 @@
+{
+  "/api/apod/route": "app/api/apod/route.js"
+}

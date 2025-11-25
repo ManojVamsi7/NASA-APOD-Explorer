@@ -1,0 +1,5 @@
+{
+  "/api/apod-gallery/route": "app/api/apod-gallery/route.js",
+  "/api/apod/route": "app/api/apod/route.js",
+  "/page": "app/page.js"
+}
